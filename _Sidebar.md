@@ -1,2 +1,2 @@
-- [[Data acquisition system for Schottky Resonator]]
+- [[DAQ system for Schottky Resonator]]
     - [[Special for CSRe]]
